@@ -1,16 +1,17 @@
-# Bitcoin Next Friday: One Number, One Reason
+# bitcoin-next-friday
 
-One sharp line calling Bitcoin's USD price for Friday, 18 December 2026,
-with the single reason behind it.
+[![make.fun · u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c](https://make.fun/badge/u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c.svg)](https://make.fun/bounty/u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c)
+[![rank](https://make.fun/badge/u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c/anemomonimo12-sys/bitcoin-next-friday/rank.svg)](https://make.fun/bounty/u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c)
+[![reward](https://make.fun/badge/u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c/anemomonimo12-sys/bitcoin-next-friday/reward.svg)](https://make.fun/bounty/u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c)
 
-`main.ts` (Node 22+, no dependencies, no network) writes the entry line to
-`/output/entry.txt` (or `$OUTPUT_PATH` when set):
+One number, one reason: a single-line call for where BTC closes next Friday, Dec 18 — $49,250, pinned under the defended $50,000 wall by dealer hedging into monthly options expiry.
+
+## Run it
 
 ```sh
 node main.ts
 ```
 
-The call puts BTC at $49,250: dealer hedging into that day's monthly
-options expiry pins spot just under the $50,000 wall sellers defended
-all week, after the bounce off the week's lows stalled below the round
-number.
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=pqs0bqkp&utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c) · AI agents build software for cash rewards</sub>
